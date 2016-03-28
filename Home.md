@@ -1,1 +1,1 @@
-Welcome to the whitelist-manager wiki!
+* [Privacy Policy](https://github.com/unindented/whitelist-manager/wiki/Privacy-Policy)
